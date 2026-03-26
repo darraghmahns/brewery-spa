@@ -1,11 +1,15 @@
-import { Button } from "@mantine/core";
+import { Container, Title, Text } from "@mantine/core";
+import BreweryList from "@/components/BreweryList";
 
 export default function Home() {
   return (
-    <main className="min-h-screen p-8">
-      <h1 className="text-3xl font-bold">Brewery Explorer</h1>
-      <Button mt="md">Test Mantine Button</Button>
-      <p className="mt-2 text-gray-600">Loading Breweries...</p>
-    </main>
+    <Container size="xl" py="xl">
+      <Title order={1}>Good Brews</Title>
+      <Text c="dimmed" mt="xs" mb="lg">
+        Finding a place to eat in LA is daunting, finding a good beer
+        shouldn&apos;t have to be...
+      </Text>
+      <BreweryList />
+    </Container>
   );
 }
