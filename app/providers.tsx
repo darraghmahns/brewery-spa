@@ -5,7 +5,8 @@ import "@mantine/core/styles.css";
 
 const theme = createTheme({
   primaryColor: "orange",
-  fontFamily: "inherit",
+  fontFamily:
+    '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
 });
 
 export default function Providers({ children }: { children: React.ReactNode }) {
