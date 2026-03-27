@@ -15,6 +15,7 @@ import {
 } from "@mantine/core";
 import { Brewery } from "@/lib/types";
 import { getBreweryById } from "@/lib/api";
+import BreweryMapWrapper from "./BreweryMapWrapper";
 
 interface BreweryDetailProps {
   id: string;
@@ -129,10 +130,18 @@ export default function BreweryDetail({ id }: BreweryDetailProps) {
         )}
 
         {brewery.latitude && brewery.longitude && (
-          <Card mt="lg" padding="xl" radius="md" withBorder bg="gray.0">
-            <Center>
-              <Text>will add map next</Text>
-            </Center>
+          <Card
+            mt="lg"
+            padding={0}
+            radius="md"
+            withBorder
+            style={{ overflow: "hidden" }}
+          >
+            <BreweryMapWrapper
+              name={brewery.name}
+              latitude={brewery.latitude}
+              longitude={brewery.longitude}
+            />
           </Card>
         )}
       </Stack>
